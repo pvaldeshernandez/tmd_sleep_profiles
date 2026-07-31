@@ -1,0 +1,38 @@
+# ==============================================================================
+# .gitignore — Sleep_Phenotypes reproduction repo
+#
+# HARD RULE: the input spreadsheet is restricted human-subjects data. It is never
+# committed, never copied out of data/, and never re-exported at the participant
+# level. Only the code is version-controlled; data/, outputs/ and figures/ are
+# all regenerated locally by `Rscript codes/00_run_all.R`.
+#
+# The .gitkeep files are what preserve the four-folder layout in a fresh clone.
+# (The runner also creates outputs/ and figures/ if they are missing.)
+# ==============================================================================
+
+# ── Input data: NEVER committed ───────────────────────────────────────────────
+data/*
+!data/.gitkeep
+
+# ── Generated results: CSVs, tables, run logs ─────────────────────────────────
+outputs/*
+!outputs/.gitkeep
+
+# ── Generated figures ─────────────────────────────────────────────────────────
+figures/*
+!figures/.gitkeep
+
+# ── R session debris ──────────────────────────────────────────────────────────
+Rplots.pdf
+.Rhistory
+.Rapp.history
+.RData
+.Ruserdata
+.Rproj.user/
+*.Rproj
+
+# ── OS / editor debris ────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+*~
+*.swp
